@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>More About Me — Kaiyang Chang</title>
+  <meta name="description" content="Beyond computer science research: cycling across Vietnam, summiting Kilimanjaro, history, culture, food, photography, and traveling the world." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+  <script src="assets/main.js" defer></script>
+  <script src="data/places.js" defer></script>
+  <script src="data/photos.js" defer></script>
+</head>
+<body class="page-wide">
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary">
+      <a class="brand" href="index.html">Kaiyang Chang</a>
+      <div class="nav-links">
+        <a href="index.html">Academic</a>
+        <a href="about.html" class="active">More About Me</a>
+        <a href="places.html">Places</a>
+        <a href="assets/cv.pdf" class="nav-cv" target="_blank" rel="noopener">CV</a>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <header class="page-intro">
+      <h1>More About Me</h1>
+      <p>
+        Outside distributed systems and security, I am drawn to history, humanities, local food,
+        and photography—and I hope to eventually travel across the entire world.
+      </p>
+    </header>
+
+    <!-- Personal Feats FIRST -->
+    <section aria-label="Personal milestones">
+      <h2 class="section-title">
+        Personal Milestones
+        <span class="section-kicker">On the Road &amp; At Altitude</span>
+      </h2>
+      <div class="feats-grid">
+        <article class="feat-card">
+          <div class="feat-kicker">
+            <span>Milestone 01 · Cycling</span>
+            <span class="feat-metric">Hanoi → Ho Chi Minh City</span>
+          </div>
+          <h2>Cycled Across Vietnam</h2>
+          <p>
+            Rode a bicycle the full length of Vietnam, starting in Hanoi in the north and pedaling south
+            all the way to Ho Chi Minh City—watching coastlines, mountain passes, towns, and kitchens shift
+            mile by mile at human speed.
+          </p>
+          <div class="feat-photos" data-milestone-group="vietnam">
+            <figure class="feat-thumb" data-src="assets/photos/vietnam-1.jpg" data-title="Setting Out from Hanoi" data-sub="Hanoi Train Street · Cycled Across Vietnam">
+              <img src="assets/photos/vietnam-1.jpg" alt="Hanoi Train Street" loading="lazy" />
+              <figcaption>Hanoi Start</figcaption>
+            </figure>
+            <figure class="feat-thumb" data-src="assets/photos/vietnam-2.jpg" data-title="Loaded for the Road South" data-sub="National Highway · Cycled Across Vietnam">
+              <img src="assets/photos/vietnam-2.jpg" alt="Touring bicycle on Vietnamese highway" loading="lazy" style="object-position: center 65%;" />
+              <figcaption>On the Highway</figcaption>
+            </figure>
+            <figure class="feat-thumb" data-src="assets/photos/vietnam-3.jpg" data-title="Riding Through Tropical Rain" data-sub="Central Vietnam · Cycled Across Vietnam">
+              <img src="assets/photos/vietnam-3.jpg" alt="Cycling through tropical rain in Vietnam" loading="lazy" />
+              <figcaption>Storm on the Road</figcaption>
+            </figure>
+            <figure class="feat-thumb" data-src="assets/photos/vietnam-4.jpg" data-title="Finish Line in Ho Chi Minh City" data-sub="Ho Chi Minh City Hall · Cycled Across Vietnam">
+              <img src="assets/photos/vietnam-4.jpg" alt="Ho Chi Minh City Hall at night" loading="lazy" style="object-position: center 55%;" />
+              <figcaption>Ho Chi Minh City</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="feat-card">
+          <div class="feat-kicker">
+            <span>Milestone 02 · Mountaineering</span>
+            <span class="feat-metric">5,895 m · Uhuru Peak</span>
+          </div>
+          <h2>Summited Mount Kilimanjaro</h2>
+          <p>
+            Climbed Africa's highest mountain in Tanzania via the Machame route in October 2023, ascending
+            from tropical rainforest to alpine rock, glaciers, and thin air at 5,895 meters.
+          </p>
+          <div class="feat-photos" data-milestone-group="kilimanjaro">
+            <figure class="feat-thumb" data-src="assets/photos/kilimanjaro-1.jpg" data-title="Morning View from the Tent" data-sub="High Camp Above the Clouds · Mount Kilimanjaro">
+              <img src="assets/photos/kilimanjaro-1.jpg" alt="View from tent above clouds on Kilimanjaro" loading="lazy" />
+              <figcaption>Above the Clouds</figcaption>
+            </figure>
+            <figure class="feat-thumb" data-src="assets/photos/kilimanjaro-2.jpg" data-title="Dawn Tea at High Camp" data-sub="Machame Route · Mount Kilimanjaro">
+              <img src="assets/photos/kilimanjaro-2.jpg" alt="Hot mug above cloud sea on Kilimanjaro" loading="lazy" />
+              <figcaption>Dawn at Camp</figcaption>
+            </figure>
+            <figure class="feat-thumb" data-src="assets/photos/kilimanjaro-3.jpg" data-title="Summit Glaciers &amp; Mountain Shadow" data-sub="Uhuru Peak (5,895 m) · Mount Kilimanjaro">
+              <img src="assets/photos/kilimanjaro-3.jpg" alt="Kilimanjaro summit glacier and sunrise shadow" loading="lazy" />
+              <figcaption>Summit Sunrise</figcaption>
+            </figure>
+            <figure class="feat-thumb" data-src="assets/photos/kilimanjaro-4.jpg" data-title="Celebrating with the Mountain Crew" data-sub="Kilimanjaro National Park · Tanzania">
+              <img src="assets/photos/kilimanjaro-4.jpg" alt="Celebrating with guides and porters on Kilimanjaro" loading="lazy" style="object-position: center 35%;" />
+              <figcaption>With the Crew</figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Four Interests: History, Humanities, Food, Photography -->
+    <section class="section" aria-label="Interests">
+      <h2 class="section-title">
+        What I Love
+        <span class="section-kicker">History · Culture · Food · Camera</span>
+      </h2>
+      <div class="passion-grid">
+        <article class="passion-card">
+          <div class="passion-kicker">01 · History</div>
+          <h3>Ancient &amp; World History</h3>
+          <p>
+            I love walking through places where centuries of history remain visible in stone, streets, and
+            museums. My deepest obsessions are Egyptian history, European history, and Chinese history—from
+            Nile temples and Mesopotamian crossroads to cathedrals, museums, and China's historic capitals.
+          </p>
+          <div class="sub-pills">
+            <span class="sub-pill">Egyptian History</span>
+            <span class="sub-pill">European History</span>
+            <span class="sub-pill">Chinese History</span>
+          </div>
+        </article>
+
+        <article class="passion-card">
+          <div class="passion-kicker">02 · Humanities &amp; Culture</div>
+          <h3>People, Cities &amp; Stories</h3>
+          <p>
+            Whether wandering bazaars in Tehran, canal alleys in Suzhou and Yangzhou, or coastal villages in
+            the Faroe Islands, I care most about how geography, language, and heritage shape everyday life.
+          </p>
+        </article>
+
+        <article class="passion-card">
+          <div class="passion-kicker">03 · Food</div>
+          <h3>Exploring Through Kitchens</h3>
+          <p>
+            The fastest way to understand a place is at the table. I seek out regional specialties wherever
+            I go—Huaiyang morning tea, Sichuan spice, Hong Kong dim sum, roadside bowls in Vietnam, Indian
+            street food, Mexican tacos, and Mediterranean markets.
+          </p>
+        </article>
+
+        <article class="passion-card">
+          <div class="passion-kicker">04 · Photography</div>
+          <h3>Landscapes &amp; Street Frames</h3>
+          <p>
+            I carry a camera to document architecture, dramatic landscapes, and ordinary street scenes—from
+            Arctic cliffs in Iceland and high-altitude light in Lhasa to sunlit historic plazas across Europe
+            and the Middle East.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Goal: Travel the World -->
+    <aside class="world-goal">
+      <div>
+        <h2>A Goal Beyond Research: See the Whole World</h2>
+        <p>
+          I hope to travel across every corner of the world—connecting history on the page with the places
+          where it unfolded. So far, my map spans <strong id="about-countries">35</strong> countries and
+          territories across <strong id="about-continents">5</strong> continents.
+        </p>
+      </div>
+      <a class="btn-primary" href="places.html">Explore My Map →</a>
+    </aside>
+
+    <!-- Masonry Photography Showcase -->
+    <section class="section" id="photography">
+      <h2 class="section-title">
+        Selected Photographs
+        <span class="section-kicker">Click Any Frame to Expand</span>
+      </h2>
+
+      <div class="gallery-toolbar">
+        <div class="filter-group" id="photo-filters" role="group" aria-label="Filter photographs">
+          <button class="filter-btn active" type="button" data-cat="All">All</button>
+          <button class="filter-btn" type="button" data-cat="Architecture & History">Architecture &amp; History</button>
+          <button class="filter-btn" type="button" data-cat="People & Streets">People &amp; Streets</button>
+          <button class="filter-btn" type="button" data-cat="Landscapes">Landscapes</button>
+        </div>
+        <span class="gallery-count" id="gallery-count"></span>
+      </div>
+
+      <div id="photo-masonry" class="photo-masonry"></div>
+    </section>
+  </main>
+
+  <!-- Full-Screen Lightbox with Prev/Next & Keyboard Navigation -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photograph viewer">
+    <div class="lightbox-inner">
+      <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+      <div class="lightbox-bar">
+        <div>
+          <strong id="lightbox-title"></strong>
+          <div id="lightbox-sub" style="font-size:0.84rem;color:var(--text-secondary);"></div>
+        </div>
+        <div class="lightbox-controls">
+          <span id="lightbox-counter" class="lightbox-counter"></span>
+          <button id="lightbox-prev" class="lightbox-close" type="button" aria-label="Previous photo">←</button>
+          <button id="lightbox-next" class="lightbox-close" type="button" aria-label="Next photo">→</button>
+          <button id="lightbox-close" class="lightbox-close" type="button">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <span>© 2026 Kaiyang Chang · Goleta, CA</span>
+      <div class="footer-links">
+        <a href="index.html">Academic</a>
+        <a href="about.html">More About Me</a>
+        <a href="places.html">Places</a>
+        <a href="assets/cv.pdf" target="_blank" rel="noopener">CV</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      // Sync live travel stats from data/places.js
+      const places = window.PLACES_DATA || [];
+      if (places.length) {
+        const countries = new Set(places.map(function (p) { return p.country; }));
+        const continents = new Set(places.map(function (p) { return p.region; }));
+        const cEl = document.getElementById("about-countries");
+        const rEl = document.getElementById("about-continents");
+        if (cEl) cEl.textContent = countries.size;
+        if (rEl) rEl.textContent = continents.size;
+      }
+
+      const allPhotos = window.PHOTOS_DATA || [];
+      const container = document.getElementById("photo-masonry");
+      const countEl = document.getElementById("gallery-count");
+      const filterBtns = document.querySelectorAll("#photo-filters .filter-btn");
+      const lightbox = document.getElementById("lightbox");
+      const lbImg = document.getElementById("lightbox-img");
+      const lbTitle = document.getElementById("lightbox-title");
+      const lbSub = document.getElementById("lightbox-sub");
+      const lbCounter = document.getElementById("lightbox-counter");
+
+      let currentCat = "All";
+      let visiblePhotos = allPhotos.slice();
+      let lightboxItems = [];
+      let activeIndex = 0;
+
+      function openLightboxList(items, idx) {
+        if (!items.length) return;
+        lightboxItems = items;
+        showLightbox(idx);
+      }
+
+      function showLightbox(idx) {
+        if (!lightboxItems.length) return;
+        activeIndex = (idx + lightboxItems.length) % lightboxItems.length;
+        const photo = lightboxItems[activeIndex];
+        lbImg.src = photo.src;
+        lbImg.alt = photo.title;
+        lbTitle.textContent = photo.title;
+        lbSub.textContent = photo.sub || (photo.location + " · " + photo.category);
+        lbCounter.textContent = (activeIndex + 1) + " / " + lightboxItems.length;
+        lightbox.classList.add("open");
+      }
+
+      // Wire milestone photo thumbnails into the shared Lightbox
+      document.querySelectorAll("[data-milestone-group]").forEach(function (groupEl) {
+        const thumbs = Array.from(groupEl.querySelectorAll(".feat-thumb"));
+        const groupItems = thumbs.map(function (el) {
+          return {
+            src: el.getAttribute("data-src"),
+            title: el.getAttribute("data-title"),
+            sub: el.getAttribute("data-sub")
+          };
+        });
+        thumbs.forEach(function (el, idx) {
+          el.addEventListener("click", function () {
+            openLightboxList(groupItems, idx);
+          });
+        });
+      });
+
+      function closeLightbox() {
+        lightbox.classList.remove("open");
+      }
+
+      document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
+      document.getElementById("lightbox-prev").addEventListener("click", function () { showLightbox(activeIndex - 1); });
+      document.getElementById("lightbox-next").addEventListener("click", function () { showLightbox(activeIndex + 1); });
+      lightbox.addEventListener("click", function (e) {
+        if (e.target === lightbox) closeLightbox();
+      });
+      document.addEventListener("keydown", function (e) {
+        if (!lightbox.classList.contains("open")) return;
+        if (e.key === "Escape") closeLightbox();
+        if (e.key === "ArrowLeft") showLightbox(activeIndex - 1);
+        if (e.key === "ArrowRight") showLightbox(activeIndex + 1);
+      });
+
+      function renderGallery() {
+        visiblePhotos = currentCat === "All"
+          ? allPhotos
+          : allPhotos.filter(function (p) { return p.category === currentCat; });
+
+        countEl.textContent = visiblePhotos.length + (visiblePhotos.length === 1 ? " frame" : " frames");
+        container.innerHTML = "";
+
+        visiblePhotos.forEach(function (photo, idx) {
+          const item = document.createElement("figure");
+          item.className = "masonry-item";
+          item.style.margin = "0 0 1rem 0";
+          item.innerHTML =
+            '<img src="' + photo.src + '" alt="' + photo.title + '" loading="lazy" />' +
+            '<figcaption class="masonry-meta">' +
+            '<span class="masonry-title">' + photo.title + '</span>' +
+            '<span class="masonry-loc">' + photo.location + '</span>' +
+            '</figcaption>';
+          item.addEventListener("click", function () { openLightboxList(visiblePhotos, idx); });
+          container.appendChild(item);
+        });
+      }
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          filterBtns.forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          currentCat = btn.getAttribute("data-cat");
+          renderGallery();
+        });
+      });
+
+      renderGallery();
+    });
+  </script>
+</body>
+</html>
